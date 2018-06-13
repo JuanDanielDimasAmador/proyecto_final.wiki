@@ -1,6 +1,6 @@
 # ÍNDICE
 
-1. RESUMEN
+1. [RESUMEN] (https://github.com/JuanDanielDimasAmador/proyecto_final/wiki/Resumen)
 2. ABSTRACT
 3. INTRODUCCIÓN
 4. PLANTEAMIENTO DEL PROBLEMA
