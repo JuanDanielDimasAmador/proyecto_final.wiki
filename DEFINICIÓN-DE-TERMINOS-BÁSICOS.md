@@ -1,1 +1,9 @@
-### DEFINICIÓN
+* Framework: En el desarrollo de software, un entorno de trabajo es una estructura conceptual y tecnológica de asistencia definida, normalmente, con artefactos o módulos concretos de software, que puede servir de base para la organización y desarrollo de software.
+* Login: En el ámbito de seguridad informática, login o logon (en español Ingresar o entrar) es el proceso mediante el cual se controla el acceso, individual a un sistema informático mediante la identificación del usuario utilizando credenciales provistas por el usuario.
+* CRUD: Crear, Leer, Actualizar y Eliminar objetos para un recurso y estas operaciones son referidas como operaciones CRUD (del inglés, Create, Read, Update, Destroy).
+* Base De Datos: Una base de datos (cuya abreviatura es BD) es una entidad en la cual se pueden almacenar datos de manera estructurada, con la menor redundancia posible. 
+* Procesador: Componente electrónico donde se realizan los procesos lógicos
+* Memoria Ram: Dispositivo de una máquina donde se almacenan datos o instrucciones que posteriormente se pueden utilizar.
+* Sistema Operativo: Es el software principal o conjunto de programas de un sistema informático que gestiona los recursos de hardware y provee servicios a los programas de aplicación de software, ejecutándose en modo privilegiado respecto de los restantes (aunque puede que parte de él se ejecute en espacio de usuario).
+* Index: Del inglés, Índice.
+* Modelo MVC: Modelo Vista Controlador (MVC) es un estilo de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario, y la lógica de control en tres componentes distintos. Modelo, Vista y Controlador.
